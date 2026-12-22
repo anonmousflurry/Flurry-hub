@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/anonmousflurry/Flurry-s-hub/refs/heads/main/Script.Lua"))()
+loadstring(game:HttpGet("https://github.com/anonmousflurry/Flurry-s-hub/blob/main/Script.Lua"))()
